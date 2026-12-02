@@ -1,6 +1,7 @@
 # Shopify & WooCommerce Store Product Scraper & App Finder (MCP)
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/caliberfoundry-shopify-woocommerce-store-intel-mcp-s6mm7t?v=95f502891b9b1988357904d4b091db35)](https://m8ven.ai/mcp/caliberfoundry/shopify-woocommerce-store-intel-mcp?s=readme)
+[![caliberfoundry/shopify-woocommerce-store-intel-mcp MCP server](https://glama.ai/mcp/servers/caliberfoundry/shopify-woocommerce-store-intel-mcp/badges/score.svg)](https://glama.ai/mcp/servers/caliberfoundry/shopify-woocommerce-store-intel-mcp)
 
 Shopify & WooCommerce Product Catalog Scraper, Discount & App-Stack Finder. Built by **Caliber Foundry** (`https://caliberfoundry.com/`) with dual **Apify Batch Actor** + real-time **Apify Standby Server Actor (`/mcp`)** support, **Pay-Per-Event** billing (`$0` start fee), and RFC 6890 SSRF protection.
 
