@@ -6,17 +6,23 @@
     "storeUrls": {
       "title": "Shopify or WooCommerce Store URLs",
       "type": "array",
-      "description": "One or more Shopify or WooCommerce storefront URLs (for example https://www.allbirds.com, https://www.tentree.com).",
+      "description": "Public Shopify or WooCommerce storefront root URLs (e.g. [\"https://www.allbirds.com\"]).",
       "editor": "stringList",
       "minItems": 1,
       "maxItems": 100,
-      "default": ["https://www.allbirds.com", "https://www.tentree.com"],
-      "prefill": ["https://www.allbirds.com", "https://www.tentree.com"]
+      "default": [
+        "https://www.allbirds.com",
+        "https://www.tentree.com"
+      ],
+      "prefill": [
+        "https://www.allbirds.com",
+        "https://www.tentree.com"
+      ]
     },
     "maxProductsPerStore": {
       "title": "Maximum Products Per Store",
       "type": "integer",
-      "description": "Maximum number of products to extract per store (set 0 to profile store metadata & apps only).",
+      "description": "Maximum product SKUs to extract per store (0 = profile metadata and apps only, up to 250).",
       "default": 10,
       "prefill": 10,
       "minimum": 0,
@@ -25,17 +31,19 @@
     "detectApps": {
       "title": "Detect Installed E-Commerce Apps & Pixels",
       "type": "boolean",
-      "description": "Scan storefront homepage HTML for Klaviyo, Recharge, Judge.me, Yotpo, Gorgias, Loox, Okendo, Attentive, Postscript, Omnisend, and Stripe/Shop Pay.",
+      "description": "Scan homepage HTML for 13 e-commerce apps (Klaviyo, Recharge, Judge.me, Yotpo, Gorgias, Shop Pay, Stripe, etc.).",
       "default": true
     },
     "timeoutMs": {
       "title": "HTTP Timeout per Request (ms)",
       "type": "integer",
-      "description": "Timeout per storefront request in milliseconds.",
+      "description": "Per-request timeout in milliseconds (1000-30000).",
       "default": 10000,
       "minimum": 1000,
       "maximum": 30000
     }
   },
-  "required": ["storeUrls"]
+  "required": [
+    "storeUrls"
+  ]
 }

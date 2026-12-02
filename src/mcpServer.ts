@@ -20,7 +20,7 @@ export function createStoreIntelMcpServer(options?: McpServerOptions): McpServer
     'inspect_ecommerce_store',
     {
       title: 'Profile Shopify / WooCommerce Store & App Stack',
-      description: 'Detects Shopify/WooCommerce platform, store metadata, currency, contact emails, and installed marketing/payment apps.',
+      description: 'Use when identifying whether an online store runs Shopify or WooCommerce and checking its currency, public contact emails, and 13 installed marketing/checkout apps (Klaviyo, Recharge, Yotpo, Gorgias, Stripe, Shop Pay) without fetching full product SKUs.',
       inputSchema: {
         storeUrl: z.string().url().describe('Public Shopify or WooCommerce storefront URL (e.g. https://www.allbirds.com).'),
       },
@@ -55,7 +55,7 @@ export function createStoreIntelMcpServer(options?: McpServerOptions): McpServer
     'extract_store_catalog',
     {
       title: 'Extract Shopify / WooCommerce Product Catalog',
-      description: 'Extracts normalized product SKUs, pricing, discounts, stock status, and installed app stack from Shopify or WooCommerce.',
+      description: 'Use when scraping product catalogs, variant min/max pricing, discount percentages, and in-stock status from any Shopify (/products.json) or WooCommerce (/wp-json/wc/store/v1/products) storefront.',
       inputSchema: {
         storeUrl: z.string().url().describe('Public Shopify or WooCommerce storefront URL.'),
         maxProducts: z.number().int().min(1).max(100).optional().default(15).describe('Max products to extract.'),

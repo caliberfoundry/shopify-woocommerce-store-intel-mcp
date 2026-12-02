@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "shopify-woocommerce-store-intel-mcp",
-  "title": "Shopify & WooCommerce Store Catalog & App-Stack Intel",
-  "description": "Unified zero-browser Shopify & WooCommerce intelligence: extracts product catalogs, variant pricing, stock ratios, store metadata, and installed e-commerce apps with Standby /mcp support.",
+  "title": "Shopify & WooCommerce Store Product Scraper & App Finder (MCP)",
+  "description": "Scrape Shopify and WooCommerce product catalogs, variant prices, compare-at discounts, stock availability, contact emails, and 13 installed apps (Klaviyo, Recharge, Yotpo, Gorgias, Stripe) via official JSON endpoints. Zero browser, Standby /mcp.",
   "version": "1.0",
   "buildTag": "latest",
   "usesStandbyMode": true,
