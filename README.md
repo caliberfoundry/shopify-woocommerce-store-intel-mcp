@@ -86,3 +86,25 @@ Point Claude Desktop, Cursor, Windsurf, or any Streamable HTTP MCP client at:
 - **Can I profile stores without pulling SKUs?** Set `maxProductsPerStore: 0` or call `inspect_ecommerce_store` in MCP mode.
 - **Local CLI Skill ($19.00 on Agensi):** [https://www.agensi.io/skills/shopify-woocommerce-store-intel](https://www.agensi.io/skills/shopify-woocommerce-store-intel)
 - **Full Caliber Foundry MCP Catalog:** [https://caliberfoundry.com/mcp/](https://caliberfoundry.com/mcp/)
+
+## Self-Hosted & Local stdio Mode (Glama / Claude Desktop / Cursor)
+
+Running without Apify runtime environment variables automatically starts standard MCP `stdio` transport:
+
+```json
+{
+  "mcpServers": {
+    "shopify-woocommerce-store-intel-mcp": {
+      "command": "node",
+      "args": ["dist/src/main.js", "--stdio"]
+    }
+  }
+}
+```
+
+Or run via Docker directly over `stdio` or standalone HTTP (`--http`, `PORT=8080`):
+
+```bash
+docker build -t caliberfoundry/shopify-woocommerce-store-intel-mcp .
+docker run -i --rm caliberfoundry/shopify-woocommerce-store-intel-mcp
+```
