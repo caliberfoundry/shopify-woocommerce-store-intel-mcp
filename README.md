@@ -1,5 +1,7 @@
 # Shopify & WooCommerce Store Catalog & App-Stack Intel (Batch + Standby MCP)
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/caliberfoundry-shopify-woocommerce-store-intel-mcp-s6mm7t?v=95f502891b9b1988357904d4b091db35)](https://m8ven.ai/mcp/caliberfoundry/shopify-woocommerce-store-intel-mcp?s=readme)
+
 Extract product catalogs, variant pricing, discount percentages, stock availability, and installed e-commerce marketing apps from **both Shopify and WooCommerce** storefronts using official JSON endpoints — zero browser overhead, zero proxies needed.
 
 Built by **Caliber Foundry** (`https://caliberfoundry.com/`). Works both as a scheduled **Apify Batch Actor** and as a real-time **Apify Server Actor (`/mcp`)** via `https://caliberfoundry--shopify-woocommerce-store-intel-mcp.apify.actor/mcp`.
