@@ -1,0 +1,63 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "recordType": { "type": "string" },
+      "storeUrl": { "type": "string" },
+      "platform": { "type": "string" },
+      "storeName": { "type": ["string", "null"] },
+      "currency": { "type": ["string", "null"] },
+      "country": { "type": ["string", "null"] },
+      "installedApps": { "type": "array" },
+      "productId": { "type": ["string", "integer", "null"] },
+      "title": { "type": ["string", "null"] },
+      "handle": { "type": ["string", "null"] },
+      "productUrl": { "type": ["string", "null"] },
+      "vendor": { "type": ["string", "null"] },
+      "productType": { "type": ["string", "null"] },
+      "priceMin": { "type": ["number", "null"] },
+      "priceMax": { "type": ["number", "null"] },
+      "compareAtPrice": { "type": ["number", "null"] },
+      "discountPercent": { "type": ["number", "null"] },
+      "inStock": { "type": ["boolean", "null"] },
+      "variantCount": { "type": ["integer", "null"] },
+      "imageUrl": { "type": ["string", "null"] },
+      "extractedAt": { "type": "string" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Store Catalog & App Stack Overview",
+      "transformation": {
+        "fields": [
+          "platform",
+          "storeName",
+          "recordType",
+          "title",
+          "priceMin",
+          "currency",
+          "discountPercent",
+          "inStock",
+          "installedApps",
+          "productUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "platform": { "label": "Platform", "format": "text" },
+          "storeName": { "label": "Store", "format": "text" },
+          "recordType": { "label": "Type", "format": "text" },
+          "title": { "label": "Product / Summary", "format": "text" },
+          "priceMin": { "label": "Price", "format": "number" },
+          "currency": { "label": "Currency", "format": "text" },
+          "discountPercent": { "label": "Discount %", "format": "number" },
+          "inStock": { "label": "In Stock", "format": "boolean" },
+          "installedApps": { "label": "Apps", "format": "array" },
+          "productUrl": { "label": "URL", "format": "link" }
+        }
+      }
+    }
+  }
+}

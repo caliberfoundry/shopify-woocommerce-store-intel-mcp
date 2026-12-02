@@ -1,0 +1,20 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "minimalMaxTotalChargeUsd": 0.01,
+  "pricingPerEvent": {
+    "actorChargeEvents": {
+      "product-extracted": {
+        "eventTitle": "Normalized Product Extracted (Shopify / WooCommerce)",
+        "eventDescription": "Charged once per product SKU extracted with variant pricing, discounts, and availability.",
+        "eventPriceUsd": 0.0008,
+        "isPrimary": true
+      },
+      "store-profiled": {
+        "eventTitle": "Store Profile & App-Stack Fingerprint",
+        "eventDescription": "Charged once per storefront profiled for metadata, collections, contact emails, and installed apps.",
+        "eventPriceUsd": 0.002,
+        "isPrimary": false
+      }
+    }
+  }
+}

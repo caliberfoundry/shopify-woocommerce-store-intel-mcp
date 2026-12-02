@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Shopify & WooCommerce Store Intelligence Results",
+  "properties": {
+    "catalog": {
+      "type": "string",
+      "title": "Extracted Products & Store Profiles Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
